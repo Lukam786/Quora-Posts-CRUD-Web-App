@@ -1,0 +1,353 @@
+
+body {
+    background-color: #f5f3ef;   
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+    color: #222;
+    
+}
+
+
+h1 {
+    color: #8b0000;   
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+
+.post {
+    background-color: #ffffff;
+    padding: 18px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+
+   
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;  
+}
+
+
+.user {
+    font-style: italic;
+    color: #555;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+.content {
+    font-style: normal;
+    color: #333;
+    font-size: 18px;
+    line-height: 1.6;
+
+   
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* //lolman */
+.new-form {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 40px;
+    width: 350px;
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    margin:auto;
+}
+
+.new-h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #2c2c2c;
+}
+
+/* ===== Inputs ===== */
+.new-post, .new-text {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+
+    /* soft neomorphism */
+    background: #ffffffaa;
+    box-shadow: inset 2px 2px 6px #c9c9c9, inset -2px -2px 6px #ffffff;
+}
+
+/* Fix textarea rows spelling */
+textarea {
+    resize: none;
+}
+
+/* ===== Button ===== */
+.new-btn {
+    width: 100%;
+    padding: 15px;
+    background: #6a5acd;     /* trendy soft purple */
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+
+    box-shadow: 0 4px 12px rgba(106, 90, 205, 0.4);
+}
+
+.new-btn:hover {
+    background: #7a6df0;
+    transform: translateY(-3px);
+}
+
+.new-btn:active {
+    transform: scale(0.97);
+}
+
+/* ===== Add New Post Button ===== */
+.add-btn-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.add-btn {
+    display: inline-block;
+    background: #6a5acd;
+    color: white;
+    padding: 14px 50px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(106, 90, 205, 0.4);
+    transition: 0.3s ease;
+}
+
+.add-btn:hover {
+    background: #7a6df0;
+    transform: translateY(-3px);
+}
+
+.add-btn:active {
+    transform: scale(0.97);
+}
+
+.view-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background: #6a5acd;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    box-shadow: 0 4px 10px rgba(106, 90, 205, 0.3);
+    transition: 0.3s ease-in-out;
+    /* height: 25px;
+    width: 100px; */
+     display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.view-btn:hover {
+    background: #7a6df0;
+    transform: translateY(-3px);
+}
+
+.view-btn:active {
+    transform: scale(0.96);
+}
+
+.show {
+    text-align: center;
+    color: #6a0dad;
+    font-size: 36px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.post-id {
+    text-align: center;
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.container-new-show {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    border-left: 6px solid #6a5acd;
+}
+
+.new-show {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.new-show span {
+    font-weight: bold;
+    color: #6a0dad;
+}
+
+/* Edit Page Container */
+.edit-container {
+    width: 450px;
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.edit-container h1 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Post Info */
+.edit-id,
+.edit-user {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+/* Form Styling */
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.edit-form label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Textarea */
+.edit-form textarea {
+    width: 100%;
+    height: 140px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    outline: none;
+    resize: none;
+    transition: border-color 0.2s;
+}
+
+.edit-form textarea:focus {
+    border-color: #6a4ffc;
+    box-shadow: 0 0 6px rgba(106, 79, 252, 0.3);
+}
+
+/* Save Button */
+.save-btn {
+    padding: 12px;
+    background: #6a4ffc;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.25s;
+    box-shadow: 0 4px 10px rgba(106, 79, 252, 0.35);
+}
+
+.save-btn:hover {
+    background: #7a5fff;
+    transform: translateY(-2px);
+}
+
+.edit-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px 18px;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #FFB800, #FFA200);
+    color: #fff;
+
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+
+    box-shadow: 0 6px 14px rgba(255, 168, 0, 0.4);
+    transition: all 0.3s ease;
+
+    border: none;
+    cursor: pointer;
+}
+
+/* Hover Animation */
+.edit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 168, 0, 0.5);
+    background: linear-gradient(135deg, #FFC733, #FFAD00);
+}
+
+/* Click Effect */
+.edit-btn:active {
+    transform: scale(0.96);
+}
+
+.delete {
+    width: 100%;
+    background: #ff4d4d;                 /* modern soft red */
+    color: #fff;
+    border: none;
+    padding: 8px 18px;                   /* same height as View / Edit */
+    border-radius: 6px;                  /* rounded modern look */
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;               /* smooth hover animation */
+    display: inline-block;
+}
+
+.delete:hover {
+    background: #e63939;                 /* slightly darker red */
+    box-shadow: 0 3px 8px rgba(255, 77, 77, 0.4);
+    transform: translateY(-1px);         /* small float effect */
+}
+
+.delete:active {
+    transform: scale(0.97);              /* natural click effect */
+}
+
